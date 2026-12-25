@@ -7,6 +7,17 @@ e este projeto segue [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Não lançado]
 
+## [0.2.7] - 2026-12-25
+
+### Corrigido
+- Links do portal com `+` no código Base64 deixaram de ser corrompidos; seis pacotes eram ignorados, entre eles o CNPJ alfanumérico (010d) e os eventos da NT 2025.002 v1.40.
+- Pacotes com o mesmo nome de arquivo em subpastas diferentes voltaram a ser extraídos.
+- Em pacotes com a mesma data, prevalece o primeiro listado no portal.
+
+### Alterado
+- O CLI atualiza os XSDs existentes quando há pacotes novos, sem exigir `--force`. Nova opção `SkipProcessedPackages` na biblioteca.
+- Schemas atualizados com os pacotes 010d v1.03, 010e v1.02 (NT 2025.002 v1.40), Distribuição de DF-e v1.04 e eventos da NT 2025.002 v1.40.
+
 ## [0.2.3] - 2026-06-23
 
 ### Corrigido

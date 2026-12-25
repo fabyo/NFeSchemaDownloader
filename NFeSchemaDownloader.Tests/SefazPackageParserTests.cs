@@ -35,6 +35,18 @@ public class SefazPackageParserTests
     }
 
     [Fact]
+    public void Parse_ShouldRestorePlusSignInBase64Links()
+    {
+        var packages = CreateParser().Parse(
+        [
+            new SefazContentNode("tituloSessao", "Versões Oficiais", null, null),
+            new SefazContentNode("indentacaoNormal", "Esquema XML 27/07/2026 (ZIP)", " exibirArquivo.aspx?conteudo=kp0 SXLuZdI= ", "Pacote ZIP")
+        ]);
+
+        Assert.EndsWith("conteudo=kp0+SXLuZdI=", Assert.Single(packages).Url);
+    }
+
+    [Fact]
     public void Parse_ShouldIgnoreTestSectionAndOldPackages()
     {
         var parser = CreateParser();

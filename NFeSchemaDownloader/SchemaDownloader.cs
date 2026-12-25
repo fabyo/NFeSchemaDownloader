@@ -66,7 +66,8 @@ public class SchemaDownloader : ISchemaDownloader
         IReadOnlyList<BrowserContextCookiesResult> cookies,
         CancellationToken cancellationToken = default)
     {
-        var sortedPackages = packages.OrderBy(p => p.Date).ToList();
+        // O portal lista do mais novo para o mais antigo: em datas iguais, o primeiro da página deve ser gravado por último.
+        var sortedPackages = packages.Reverse().OrderBy(p => p.Date).ToList();
 
         if (sortedPackages.Count == 0)
         {
@@ -83,6 +84,19 @@ public class SchemaDownloader : ISchemaDownloader
 
         Directory.CreateDirectory(_extractionDir);
         var manifest = await _manifestStore.LoadAsync(cancellationToken);
+
+        if (_options.SkipProcessedPackages)
+        {
+            var firstPending = sortedPackages.FindIndex(package => !manifest.ContainsProcessedPackage(package));
+            if (firstPending < 0)
+            {
+                _logger.LogInformation("All schema packages are already present in the local manifest");
+                return;
+            }
+
+            // Reaplica também os pacotes posteriores ao primeiro pendente para que o mais novo sempre prevaleça.
+            sortedPackages = sortedPackages.GetRange(firstPending, sortedPackages.Count - firstPending);
+        }
 
         var maxConcurrency = Math.Max(1, _options.MaxDownloadConcurrency);
         using var downloadGate = new SemaphoreSlim(maxConcurrency);

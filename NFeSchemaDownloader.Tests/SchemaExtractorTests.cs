@@ -22,6 +22,37 @@ public class SchemaExtractorTests
     }
 
     [Fact]
+    public async Task ExtractXsdFilesAsync_ShouldKeepLastEntry_WhenFileNameIsRepeated()
+    {
+        var directory = Path.Combine(Path.GetTempPath(), "schemas_duplicate_" + Guid.NewGuid());
+        try
+        {
+            using var zipStream = new MemoryStream();
+            using (var archive = new ZipArchive(zipStream, ZipArchiveMode.Create, true))
+            {
+                foreach (var folder in new[] { "Evento", "NFe" })
+                {
+                    using var writer = new StreamWriter(archive.CreateEntry($"{folder}/tipos.xsd").Open());
+                    writer.Write(folder);
+                }
+            }
+
+            zipStream.Position = 0;
+            var extractor = new SchemaExtractor(Options.Create(new NFeSchemaOptions { ExtractionDirectory = directory }));
+
+            Assert.Single(await extractor.ExtractXsdFilesAsync(zipStream));
+            Assert.Equal("NFe", await File.ReadAllTextAsync(Path.Combine(directory, "tipos.xsd")));
+        }
+        finally
+        {
+            if (Directory.Exists(directory))
+            {
+                Directory.Delete(directory, true);
+            }
+        }
+    }
+
+    [Fact]
     public async Task ExtractXsdFilesAsync_ShouldValidateValidSchema_WhenEnabled()
     {
         var tempExtractionDir = Path.Combine(Path.GetTempPath(), "schemas_validate_ok_" + Guid.NewGuid());
