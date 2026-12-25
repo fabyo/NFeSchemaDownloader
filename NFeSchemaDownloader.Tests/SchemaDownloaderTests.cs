@@ -109,6 +109,62 @@ public class SchemaDownloaderTests
     }
 
     [Fact]
+    public async Task DownloadAndExtractAsync_ShouldApplyNewPackagesAndKeepNewestFile_WhenSkippingProcessed()
+    {
+        var directory = Path.Combine(Path.GetTempPath(), "schemas_skip_processed_" + Guid.NewGuid());
+        var requests = new List<string>();
+        var handler = new Mock<HttpMessageHandler>();
+        handler.Protected()
+            .Setup<Task<HttpResponseMessage>>("SendAsync", ItExpr.IsAny<HttpRequestMessage>(), ItExpr.IsAny<CancellationToken>())
+            .ReturnsAsync((HttpRequestMessage request, CancellationToken _) =>
+            {
+                var name = Path.GetFileNameWithoutExtension(request.RequestUri!.AbsolutePath);
+                requests.Add(name);
+                var zip = new MemoryStream();
+                using (var archive = new ZipArchive(zip, ZipArchiveMode.Create, true))
+                {
+                    using var writer = new StreamWriter(archive.CreateEntry("leiaute.xsd").Open());
+                    writer.Write(name);
+                }
+
+                return new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(zip.ToArray()) };
+            });
+
+        ReleasePackage Package(int month) => new()
+        {
+            Url = $"https://fake.sefaz.gov.br/p{month}.zip",
+            Date = new DateTime(2026, month, 1),
+            Text = $"p{month}"
+        };
+
+        async Task<string> SyncAsync(params int[] months)
+        {
+            requests.Clear();
+            await CreateDownloader(handler.Object, directory, options => options.SkipProcessedPackages = true)
+                .DownloadAndExtractAsync(months.Select(Package).ToList(), []);
+            return await File.ReadAllTextAsync(Path.Combine(directory, "leiaute.xsd"));
+        }
+
+        try
+        {
+            Assert.Equal("p1", await SyncAsync(1));
+            Assert.Equal("p3", await SyncAsync(3, 1));
+            Assert.Equal(["p3"], requests);
+            Assert.Equal("p3", await SyncAsync(3, 2, 1));
+            Assert.Equal(["p2", "p3"], requests);
+            Assert.Equal("p3", await SyncAsync(3, 2, 1));
+            Assert.Empty(requests);
+        }
+        finally
+        {
+            if (Directory.Exists(directory))
+            {
+                Directory.Delete(directory, true);
+            }
+        }
+    }
+
+    [Fact]
     public async Task DownloadAndExtractAsync_ShouldExtractOnlyXsdFiles()
     {
         // Arrange

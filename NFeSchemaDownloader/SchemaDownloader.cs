@@ -85,6 +85,19 @@ public class SchemaDownloader : ISchemaDownloader
         Directory.CreateDirectory(_extractionDir);
         var manifest = await _manifestStore.LoadAsync(cancellationToken);
 
+        if (_options.SkipProcessedPackages)
+        {
+            var firstPending = sortedPackages.FindIndex(package => !manifest.ContainsProcessedPackage(package));
+            if (firstPending < 0)
+            {
+                _logger.LogInformation("All schema packages are already present in the local manifest");
+                return;
+            }
+
+            // Reaplica também os pacotes posteriores ao primeiro pendente para que o mais novo sempre prevaleça.
+            sortedPackages = sortedPackages.GetRange(firstPending, sortedPackages.Count - firstPending);
+        }
+
         var maxConcurrency = Math.Max(1, _options.MaxDownloadConcurrency);
         using var downloadGate = new SemaphoreSlim(maxConcurrency);
         using var extractionGate = new SemaphoreSlim(1);

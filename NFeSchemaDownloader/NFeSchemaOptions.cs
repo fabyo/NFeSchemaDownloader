@@ -46,6 +46,12 @@ public sealed class NFeSchemaOptions
     public bool OverwriteExistingFiles { get; set; } = true;
 
     /// <summary>
+    /// Gets or sets whether packages already recorded in the manifest are skipped. When a package is missing from
+    /// the manifest, it and every later package are processed, so newer files always win.
+    /// </summary>
+    public bool SkipProcessedPackages { get; set; }
+
+    /// <summary>
     /// Gets or sets the manifest file name stored in the extraction directory.
     /// </summary>
     public string ManifestFileName { get; set; } = ".nfe-schema-manifest.json";

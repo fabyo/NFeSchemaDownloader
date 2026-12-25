@@ -39,7 +39,7 @@ namespace NFeSchemaDownloader.Cli
                         options.PlaywrightNavigationTimeout = cliOptions.PlaywrightTimeout;
                         options.MaxDownloadConcurrency = cliOptions.Concurrency;
                         options.DryRun = cliOptions.DryRun;
-                        options.OverwriteExistingFiles = cliOptions.Force;
+                        options.SkipProcessedPackages = !cliOptions.Force;
                         options.RetryCount = cliOptions.RetryCount;
                         options.RetryBaseDelay = cliOptions.RetryBaseDelay;
                         options.ValidateExtractedSchemas = cliOptions.ValidateSchemas;
@@ -299,7 +299,7 @@ namespace NFeSchemaDownloader.Cli
             Console.WriteLine("  --playwright-timeout <value> Playwright navigation timeout as seconds or TimeSpan. Default: 00:01:30");
             Console.WriteLine("  --concurrency <number>    Maximum concurrent downloads. Default: 1");
             Console.WriteLine("  --dry-run                 List discovered packages without downloading.");
-            Console.WriteLine("  --force                   Overwrite existing XSD files.");
+            Console.WriteLine("  --force                   Download and extract every package again.");
             Console.WriteLine("  --retry-count <number>    Retry count for transient HTTP failures. Default: 3");
             Console.WriteLine("  --retry-delay <value>     Base retry delay as seconds or TimeSpan. Default: 00:00:01");
             Console.WriteLine("  --validate-schemas        Validate extracted XSD files.");

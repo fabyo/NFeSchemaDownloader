@@ -109,6 +109,7 @@ services.AddSingleton<IProgress<NFeSchemaSyncProgress>>(
 | `PlaywrightNavigationTimeout` | `00:01:30` | Timeout usado na navegação do Playwright. |
 | `DryRun` | `false` | Lista pacotes descobertos sem baixar. |
 | `OverwriteExistingFiles` | `true` | Permite sobrescrever XSDs existentes. |
+| `SkipProcessedPackages` | `false` | Ignora pacotes já registrados no manifesto e aplica os novos sobre os existentes. |
 | `ManifestFileName` | `.nfe-schema-manifest.json` | Arquivo de manifesto incremental. |
 | `RetryCount` | `3` | Número de tentativas extras para falhas HTTP transientes. |
 | `RetryBaseDelay` | `00:00:01` | Delay base do backoff exponencial. |
@@ -143,7 +144,7 @@ Flags disponíveis:
 | `--playwright-timeout <seconds|TimeSpan>` | Timeout da navegação Playwright, por exemplo `180` ou `00:03:00`. |
 | `--concurrency <number>` | Máximo de downloads simultâneos. |
 | `--dry-run` | Lista pacotes encontrados sem baixar. |
-| `--force` | Sobrescreve arquivos existentes e reprocessa pacotes. |
+| `--force` | Baixa e extrai novamente todos os pacotes. |
 | `--retry-count <number>` | Número de retries para falhas HTTP transientes. |
 | `--retry-delay <seconds|TimeSpan>` | Delay base do backoff exponencial. |
 | `--validate-schemas` | Valida os arquivos XSD após a extração. |
@@ -154,7 +155,9 @@ Flags disponíveis:
 
 O downloader cria um manifesto local chamado `.nfe-schema-manifest.json` dentro do diretório de extração. Ele registra os pacotes processados, os metadados HTTP observados no download (`Content-Type`, `Content-Length`, `ETag`, `Last-Modified` e filename remoto) e os XSDs extraídos com tamanho e SHA-256.
 
-Quando overwrite está desativado, pacotes já registrados no manifesto são ignorados para evitar downloads redundantes. No CLI, use `--force` quando quiser baixar e sobrescrever novamente.
+Quando overwrite está desativado, pacotes já registrados no manifesto são ignorados para evitar downloads redundantes. 
+
+O CLI usa `SkipProcessedPackages`: baixa só o que ainda não está no manifesto e atualiza os XSDs existentes. Use `--force` para baixar e extrair tudo novamente.
 
 ## Extração Transacional
 
