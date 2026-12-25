@@ -66,7 +66,8 @@ public class SchemaDownloader : ISchemaDownloader
         IReadOnlyList<BrowserContextCookiesResult> cookies,
         CancellationToken cancellationToken = default)
     {
-        var sortedPackages = packages.OrderBy(p => p.Date).ToList();
+        // O portal lista do mais novo para o mais antigo: em datas iguais, o primeiro da página deve ser gravado por último.
+        var sortedPackages = packages.Reverse().OrderBy(p => p.Date).ToList();
 
         if (sortedPackages.Count == 0)
         {

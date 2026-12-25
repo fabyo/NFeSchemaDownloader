@@ -70,6 +70,45 @@ public class SchemaDownloaderTests
     }
 
     [Fact]
+    public async Task DownloadAndExtractAsync_ShouldKeepFirstListedPackage_WhenDatesAreEqual()
+    {
+        var directory = Path.Combine(Path.GetTempPath(), "schemas_same_date_" + Guid.NewGuid());
+        var handler = new Mock<HttpMessageHandler>();
+        handler.Protected()
+            .Setup<Task<HttpResponseMessage>>("SendAsync", ItExpr.IsAny<HttpRequestMessage>(), ItExpr.IsAny<CancellationToken>())
+            .ReturnsAsync((HttpRequestMessage request, CancellationToken _) =>
+            {
+                var zip = new MemoryStream();
+                using (var archive = new ZipArchive(zip, ZipArchiveMode.Create, true))
+                {
+                    using var writer = new StreamWriter(archive.CreateEntry("leiaute.xsd").Open());
+                    writer.Write(Path.GetFileNameWithoutExtension(request.RequestUri!.AbsolutePath));
+                }
+
+                return new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(zip.ToArray()) };
+            });
+
+        try
+        {
+            var date = new DateTime(2026, 7, 10);
+            await CreateDownloader(handler.Object, directory).DownloadAndExtractAsync(
+            [
+                new ReleasePackage { Url = "https://fake.sefaz.gov.br/010e.zip", Date = date, Text = "010e" },
+                new ReleasePackage { Url = "https://fake.sefaz.gov.br/010d.zip", Date = date, Text = "010d" }
+            ]);
+
+            Assert.Equal("010e", await File.ReadAllTextAsync(Path.Combine(directory, "leiaute.xsd")));
+        }
+        finally
+        {
+            if (Directory.Exists(directory))
+            {
+                Directory.Delete(directory, true);
+            }
+        }
+    }
+
+    [Fact]
     public async Task DownloadAndExtractAsync_ShouldExtractOnlyXsdFiles()
     {
         // Arrange

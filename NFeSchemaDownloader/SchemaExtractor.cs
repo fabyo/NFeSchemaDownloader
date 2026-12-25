@@ -96,6 +96,13 @@ public sealed class SchemaExtractor : ISchemaExtractor
                 }
 
                 ValidateSchemaIfEnabled(tempPath);
+                // Pacotes podem repetir o mesmo nome em subpastas; o arquivo temporário já contém a última ocorrência.
+                if (pendingFiles.Any(file => string.Equals(file.FileName, fileName, StringComparison.OrdinalIgnoreCase)))
+                {
+                    _logger.LogWarning("Duplicate XSD file name {FileName} in package; keeping the last entry", fileName);
+                    continue;
+                }
+
                 pendingFiles.Add(new PendingExtractedFile(fileName, tempPath, destPath));
             }
 

@@ -114,7 +114,8 @@ public sealed class SefazPackageParser : ISefazPackageParser
                 continue;
             }
 
-            var link = node.Link.Trim().Replace(" ", "");
+            // O portal publica alguns códigos Base64 com espaço no lugar de "+"; removê-lo invalida o link.
+            var link = node.Link.Trim().Replace(" ", "+");
             var absoluteUrl = new Uri(new Uri(_baseUrl), link).ToString();
 
             var package = new ReleasePackage

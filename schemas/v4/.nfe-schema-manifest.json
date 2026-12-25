@@ -2,569 +2,6 @@
   "Version": 1,
   "Packages": [
     {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=KPKKxDMtJ50=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.10) (10/04/2017) (ZIP)",
-      "PublishedAt": "2017-04-10T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:46.7332597+00:00",
-      "Files": [
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=51K60G9B2Ss=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novo leiaute da NF-e, NT 2016.002 v.1.50) (27/04/2017) (ZIP)",
-      "PublishedAt": "2017-04-27T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:47.0991266+00:00",
-      "Files": [
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=P7nq1EHFeu8=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.30) (14/09/2017) (ZIP)",
-      "PublishedAt": "2017-09-14T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:47.6434128+00:00",
-      "Files": [
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=hf4wldv89mQ=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novo leiaute da NF-e, NT 2016.002 v.1.40) (24/10/2017) (ZIP)",
-      "PublishedAt": "2017-10-24T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:47.8743616+00:00",
-      "Files": [
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WBAhKoN7XPo=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novas valida\u00E7\u00F5es do GTIN, Nota T\u00E9cnica 2017.001 v.1.00) (06/12/2017) (ZIP)",
-      "PublishedAt": "2017-12-06T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:48.0617915+00:00",
-      "Files": [
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yA5Y2t7Zdn8=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Evento de Averba\u00E7\u00E3o v1.00 (atualizado em 23/08/2018) (ZIP)",
-      "PublishedAt": "2018-08-23T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:48.2656148+00:00",
-      "Files": [
-        {
-          "FileName": "Averb_v1.00.xsd",
-          "Length": 661,
-          "Sha256": "d8c07735204a581a504df512f88de2b0053d8f3febadc3cd7884062e19ea59fd"
-        },
-        {
-          "FileName": "e790700_v1.00.xsd",
-          "Length": 6775,
-          "Sha256": "defac96a3cbb4b2bbf042383281e40ee65151b14b858cb5cab2a8e7715378a4a"
-        },
-        {
-          "FileName": "envAverb_v1.00.xsd",
-          "Length": 589,
-          "Sha256": "1f47cbf61b12b51ffec4ce1d14a1c2205057d2244bd198d581930b6b4c665e24"
-        },
-        {
-          "FileName": "leiauteAverb_v1.00.xsd",
-          "Length": 21839,
-          "Sha256": "ad0046769de4dea04e761cfd6ab2b21bc57540f4fc3c2ddb908e1c0f2d2f47b3"
-        },
-        {
-          "FileName": "procAverbNFe_v1.00.xsd",
-          "Length": 627,
-          "Sha256": "f194b4edd46a9652f358549e440af8cbd6b4c4694341f7adc948ca2edaac44e5"
-        },
-        {
-          "FileName": "retEnvAverb_v1.00.xsd",
-          "Length": 593,
-          "Sha256": "928f9c538bc72acee4b1b0716f34b2b3f790a029691a71ad47f9bcd1b174e40d"
-        },
-        {
-          "FileName": "tiposBasico_v1.03.xsd",
-          "Length": 31233,
-          "Sha256": "f20b13ad50eac1235aac2114fd1a98d89527c4bf895cb4e7a73342eaf53780da"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
       "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=i8zkC4UsoIc=",
       "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Distribui\u00E7\u00E3o de DF-e v.1.03. Publicado em 23/06/2022 (ZIP)",
       "PublishedAt": "2022-06-23T00:00:00",
@@ -594,555 +31,6 @@
           "FileName": "tiposDistDFe_v1.01.xsd",
           "Length": 6877,
           "Sha256": "d8741cb99c9a73bc82ca1d2126dcf2782f63d472731d6ff6f090ee1f13077486"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yxUPAVPKsmA=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9o (Novo leiaute da NF-e, NT 2024.001 v.1.00) (ZIP). Publicado em 04/06/2024",
-      "PublishedAt": "2024-06-04T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:48.9776336+00:00",
-      "Files": [
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=sjdK/JDjQs8=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9p (Novo leiaute da NF-e, NT 2024.003 v.1.03) (ZIP). Publicado em 24/02/2025",
-      "PublishedAt": "2025-02-24T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:49.5129273+00:00",
-      "Files": [
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        },
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WJZMmPlQAE4=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010a (Novo leiaute da NF-e, NT 2025.002 v.1.01) (ZIP). Publicado em 15/04/2025",
-      "PublishedAt": "2025-04-15T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:49.6906123+00:00",
-      "Files": [
-        {
-          "FileName": "DFeTiposBasicos_v1.00.xsd",
-          "Length": 54264,
-          "Sha256": "80815b1db037a5f284073c66889401b99149543e053589677217f7df5d3f707a"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G3fIxJUvAD8=",
-      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Evento de Averba\u00E7\u00E3o v1.01 (atualizado em 30/04/2025) (ZIP)",
-      "PublishedAt": "2025-04-30T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:49.8691624+00:00",
-      "Files": [
-        {
-          "FileName": "Averb_v1.00.xsd",
-          "Length": 661,
-          "Sha256": "d8c07735204a581a504df512f88de2b0053d8f3febadc3cd7884062e19ea59fd"
-        },
-        {
-          "FileName": "e790700_v1.00.xsd",
-          "Length": 6775,
-          "Sha256": "defac96a3cbb4b2bbf042383281e40ee65151b14b858cb5cab2a8e7715378a4a"
-        },
-        {
-          "FileName": "envAverb_v1.00.xsd",
-          "Length": 589,
-          "Sha256": "1f47cbf61b12b51ffec4ce1d14a1c2205057d2244bd198d581930b6b4c665e24"
-        },
-        {
-          "FileName": "leiauteAverb_v1.00.xsd",
-          "Length": 21839,
-          "Sha256": "ad0046769de4dea04e761cfd6ab2b21bc57540f4fc3c2ddb908e1c0f2d2f47b3"
-        },
-        {
-          "FileName": "procAverbNFe_v1.00.xsd",
-          "Length": 627,
-          "Sha256": "f194b4edd46a9652f358549e440af8cbd6b4c4694341f7adc948ca2edaac44e5"
-        },
-        {
-          "FileName": "retEnvAverb_v1.00.xsd",
-          "Length": 593,
-          "Sha256": "928f9c538bc72acee4b1b0716f34b2b3f790a029691a71ad47f9bcd1b174e40d"
-        },
-        {
-          "FileName": "tiposBasico_v1.03.xsd",
-          "Length": 31233,
-          "Sha256": "f20b13ad50eac1235aac2114fd1a98d89527c4bf895cb4e7a73342eaf53780da"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=0qRvxtvKcj4=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9q (Novo leiaute da NF-e, NT 2025.001 v.1.00) (ZIP). Publicado em 19/05/2025",
-      "PublishedAt": "2025-05-19T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:50.0484393+00:00",
-      "Files": [
-        {
-          "FileName": "consReciNFe_v4.00.xsd",
-          "Length": 619,
-          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
-        },
-        {
-          "FileName": "consSitNFe_v4.00.xsd",
-          "Length": 577,
-          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
-        },
-        {
-          "FileName": "consStatServ_v4.00.xsd",
-          "Length": 604,
-          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
-        },
-        {
-          "FileName": "enviNFe_v4.00.xsd",
-          "Length": 609,
-          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
-        },
-        {
-          "FileName": "inutNFe_v4.00.xsd",
-          "Length": 615,
-          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
-        },
-        {
-          "FileName": "leiauteConsSitNFe_v4.00.xsd",
-          "Length": 20502,
-          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
-        },
-        {
-          "FileName": "leiauteConsStatServ_v4.00.xsd",
-          "Length": 4000,
-          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
-        },
-        {
-          "FileName": "leiauteInutNFe_v4.00.xsd",
-          "Length": 7994,
-          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "procInutNFe_v4.00.xsd",
-          "Length": 588,
-          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
-        },
-        {
-          "FileName": "procNFe_v4.00.xsd",
-          "Length": 531,
-          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
-        },
-        {
-          "FileName": "retConsReciNFe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
-        },
-        {
-          "FileName": "retConsSitNFe_v4.00.xsd",
-          "Length": 611,
-          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
-        },
-        {
-          "FileName": "retConsStatServ_v4.00.xsd",
-          "Length": 613,
-          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
-        },
-        {
-          "FileName": "retEnviNFe_v4.00.xsd",
-          "Length": 626,
-          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
-        },
-        {
-          "FileName": "retInutNFe_v4.00.xsd",
-          "Length": 632,
-          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=T97MsW48FOM=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.10, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 09/06/2025",
-      "PublishedAt": "2025-06-09T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:50.2321273+00:00",
-      "Files": [
-        {
-          "FileName": "DFeTiposBasicos_v1.00.xsd",
-          "Length": 54264,
-          "Sha256": "80815b1db037a5f284073c66889401b99149543e053589677217f7df5d3f707a"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=R3nupHT9LqA=",
-      "Text": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.20 - RTC (ZIP). Publicado em 18/08/2025",
-      "PublishedAt": "2025-08-18T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:50.76489+00:00",
-      "Files": [
-        {
-          "FileName": "e110001_v1.00.xsd",
-          "Length": 2924,
-          "Sha256": "8f4911c2e617bf81a473db690733abbec7f1513b76bc563341c01c44a1f8f200"
-        },
-        {
-          "FileName": "e112110_v1.00.xsd",
-          "Length": 2949,
-          "Sha256": "10bf7c0df0038155201ea37d9c12b68b4cbea02867370afa3c4863af729b6016"
-        },
-        {
-          "FileName": "e112120_v1.00 .xsd",
-          "Length": 4516,
-          "Sha256": "27e654b1c7eee2feb4fffa694f0b5ee16618f61f7f849517a714c60cfd1e450c"
-        },
-        {
-          "FileName": "e112130_v1.00.xsd",
-          "Length": 5366,
-          "Sha256": "1c1f5e024bc6fba5d5dc2ea01d49b20d089ec5870dc89bc7f17135610e7ca4e8"
-        },
-        {
-          "FileName": "e112140_v1.00.xsd",
-          "Length": 4534,
-          "Sha256": "ec52646b5d7931dc87a41d6f11c585534d49bdf3d63ded6acbb52dc1b6bb4090"
-        },
-        {
-          "FileName": "e211110_v1.00.xsd",
-          "Length": 5441,
-          "Sha256": "6a547790c59890981a15dfb78c0c50fbaf064aa7ebbd756f26b2238811b41892"
-        },
-        {
-          "FileName": "e211120_v1.00.xsd",
-          "Length": 5215,
-          "Sha256": "56ffbebe2e9c957117c67892c5e3cf8a22dc03c2e8264fde45cae453b3e2b4fd"
-        },
-        {
-          "FileName": "e211124_v1.00.xsd",
-          "Length": 4602,
-          "Sha256": "f3be0304553022bfb44852a023cc1853686f2ba5cb017dfc87dace87dfd85945"
-        },
-        {
-          "FileName": "e211128_v1.00.xsd",
-          "Length": 2944,
-          "Sha256": "57a4df9a386af8b575ea1d5499a9b0b2dcb781169b40c390dfeb239f14605385"
-        },
-        {
-          "FileName": "e211130_v1.00.xsd",
-          "Length": 4286,
-          "Sha256": "9c6086a885c8f32c920437151aa3e6fa14f6f6f56055416805f3392c646fc0dd"
-        },
-        {
-          "FileName": "e211140_v1.00.xsd",
-          "Length": 4429,
-          "Sha256": "1081fbfdc78dbca20be80d9ee8abae094211100e4b5eea12c1b8c861e737619c"
-        },
-        {
-          "FileName": "e211150_v1.00.xsd",
-          "Length": 3709,
-          "Sha256": "de2504594bc3c317adab421c52b8fad35ad6406519b7198bb0d90406a2c6d2b1"
-        },
-        {
-          "FileName": "e212110_v1.00.xsd",
-          "Length": 3038,
-          "Sha256": "e4f76579f2324dccf361bcdfcc551e9ff5f021eefbb5ac8662c28fc12dcfe04a"
-        },
-        {
-          "FileName": "e212120_v1.00.xsd",
-          "Length": 2901,
-          "Sha256": "bacfaf3ee4e5ecf5517e42892f172ebb016203c4198671129612d7f32e0a6ba5"
-        },
-        {
-          "FileName": "e412120_v1.00.xsd",
-          "Length": 3542,
-          "Sha256": "6396c50672e7e93032b82b31a3f8b79e9494faaa65f9a470deaff399d4a91a89"
-        },
-        {
-          "FileName": "e412130_v1.00.xsd",
-          "Length": 3541,
-          "Sha256": "226f883090516d776ce632cb72f7ce4d3e6aa2b47432b21bec05a4bb29f276c8"
-        },
-        {
-          "FileName": "tiposBasico_v1.03.xsd",
-          "Length": 31233,
-          "Sha256": "f20b13ad50eac1235aac2114fd1a98d89527c4bf895cb4e7a73342eaf53780da"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lM8atKSxb90=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.20, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 20/08/2025",
-      "PublishedAt": "2025-08-20T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:50.9621334+00:00",
-      "Files": [
-        {
-          "FileName": "DFeTiposBasicos_v1.00.xsd",
-          "Length": 54264,
-          "Sha256": "80815b1db037a5f284073c66889401b99149543e053589677217f7df5d3f707a"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
         }
       ]
     },
@@ -1236,39 +124,6 @@
           "FileName": "tiposGeralNFAg_v1.00.xsd",
           "Length": 27126,
           "Sha256": "805b84f4de35cfadefa3d29cd72ae685769dc30385f87dbdb44266f96ec85e06"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zaSePUxCMcs=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.30, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 07/10/2025",
-      "PublishedAt": "2025-10-07T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:51.6826737+00:00",
-      "Files": [
-        {
-          "FileName": "DFeTiposBasicos_v1.00.xsd",
-          "Length": 54264,
-          "Sha256": "80815b1db037a5f284073c66889401b99149543e053589677217f7df5d3f707a"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
         },
         {
           "FileName": "xmldsig-core-schema_v1.01.xsd",
@@ -1670,39 +525,6 @@
       ]
     },
     {
-      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8chO69DQYZ8=",
-      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010c (NT 2022.002 v.1.30) (ZIP) - (Publicado em 26/03/2026)",
-      "PublishedAt": "2026-03-26T00:00:00",
-      "ProcessedAt": "2026-06-22T19:49:52.9962593+00:00",
-      "Files": [
-        {
-          "FileName": "DFeTiposBasicos_v1.00.xsd",
-          "Length": 54264,
-          "Sha256": "80815b1db037a5f284073c66889401b99149543e053589677217f7df5d3f707a"
-        },
-        {
-          "FileName": "leiauteNFe_v4.00.xsd",
-          "Length": 351128,
-          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
-        },
-        {
-          "FileName": "nfe_v4.00.xsd",
-          "Length": 637,
-          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
-        },
-        {
-          "FileName": "tiposBasico_v4.00.xsd",
-          "Length": 21988,
-          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
-        },
-        {
-          "FileName": "xmldsig-core-schema_v1.01.xsd",
-          "Length": 3749,
-          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
-        }
-      ]
-    },
-    {
       "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bxhlRXyeAIg=",
       "Text": "Schemas XML NFGas - Pacote de Libera\u00E7\u00E3o 1.00e (ZIP) - (Publicado em 07/04/2026)",
       "PublishedAt": "2026-04-07T00:00:00",
@@ -1895,6 +717,2054 @@
           "FileName": "xmldsig-core-schema_v1.01.xsd",
           "Length": 3749,
           "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=KPKKxDMtJ50=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.10) (10/04/2017) (ZIP)",
+      "PublishedAt": "2017-04-10T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:16.5080018+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 42022
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21109,
+          "Sha256": "33a2ec88e76bc0aef8f44935dfae126953e76e7f0a7a8117d54a36c3abd34e12"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 284878,
+          "Sha256": "1804dda867d37e0eaa6177b6202eb71be6b70c2837d4f8bf2733408d9aeb2196"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=51K60G9B2Ss=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novo leiaute da NF-e, NT 2016.002 v.1.50) (27/04/2017) (ZIP)",
+      "PublishedAt": "2017-04-27T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:16.679127+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_NT_2016_002_v1_50.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 40810
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 288301,
+          "Sha256": "e636eeb43cb8c1e0eccf346dab2e0e0fc4da204c153ff213af85edf334964efa"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21476,
+          "Sha256": "ea470ae432e6662c64477d1935e641cdb2279ab487f8bfda6c0eafce6c28d840"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=5yYdg\u002BdcUkc=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (28/07/2017) (ZIP)",
+      "PublishedAt": "2017-07-28T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:16.8095156+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_NT_v1_20.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 42315
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21109,
+          "Sha256": "33a2ec88e76bc0aef8f44935dfae126953e76e7f0a7a8117d54a36c3abd34e12"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 287425,
+          "Sha256": "40cb05fcab1fee3e6ccf63bc8f41dcfef28f6e1034149bb3d4e52a4c906c3c43"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=P7nq1EHFeu8=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.30) (14/09/2017) (ZIP)",
+      "PublishedAt": "2017-09-14T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:16.9250201+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_V1.30.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 42327
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21109,
+          "Sha256": "33a2ec88e76bc0aef8f44935dfae126953e76e7f0a7a8117d54a36c3abd34e12"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 287534,
+          "Sha256": "7b82823ecc422ca94ebe92862e40b0900272156ee2d74ab6f819cb738169e3f3"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=hf4wldv89mQ=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novo leiaute da NF-e, NT 2016.002 v.1.40) (24/10/2017) (ZIP)",
+      "PublishedAt": "2017-10-24T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.027606+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_v1_40.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 41802
+      },
+      "Files": [
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 287211,
+          "Sha256": "fb1882d1aacbede8cc030136a1e8c8aeab5cf0e975d06d7b08d5339efaf0f146"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21481,
+          "Sha256": "387d0fd8f7ae8913dc3793f0ede4967e5547f1199930217669b78c26b795ae61"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WBAhKoN7XPo=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o No. 9 (Novas valida\u00E7\u00F5es do GTIN, Nota T\u00E9cnica 2017.001 v.1.00) (06/12/2017) (ZIP)",
+      "PublishedAt": "2017-12-06T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.1157725+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_2017_001.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 42193
+      },
+      "Files": [
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 287404,
+          "Sha256": "1ff605edf498d459acec4a05cfa37adc020cfd8c0b47517430d7dc695ba4559b"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21481,
+          "Sha256": "387d0fd8f7ae8913dc3793f0ede4967e5547f1199930217669b78c26b795ae61"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yA5Y2t7Zdn8=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Evento de Averba\u00E7\u00E3o v1.00 (atualizado em 23/08/2018) (ZIP)",
+      "PublishedAt": "2018-08-23T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.1795011+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "Evento_Averb_PL_v1.00.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 12235
+      },
+      "Files": [
+        {
+          "FileName": "Averb_v1.00.xsd",
+          "Length": 661,
+          "Sha256": "d8c07735204a581a504df512f88de2b0053d8f3febadc3cd7884062e19ea59fd"
+        },
+        {
+          "FileName": "e790700_v1.00.xsd",
+          "Length": 5810,
+          "Sha256": "30d533d58840fc3ee3f57d4ee96938e20f0675c3b801d5cb293202f34b24ed37"
+        },
+        {
+          "FileName": "envAverb_v1.00.xsd",
+          "Length": 589,
+          "Sha256": "1f47cbf61b12b51ffec4ce1d14a1c2205057d2244bd198d581930b6b4c665e24"
+        },
+        {
+          "FileName": "leiauteAverb_v1.00.xsd",
+          "Length": 22014,
+          "Sha256": "d063bb20bd4ddfc2e6b8c92a7dafb54f6c3f35e6878b5e38494d31688a5233ef"
+        },
+        {
+          "FileName": "procAverbNFe_v1.00.xsd",
+          "Length": 627,
+          "Sha256": "f194b4edd46a9652f358549e440af8cbd6b4c4694341f7adc948ca2edaac44e5"
+        },
+        {
+          "FileName": "retEnvAverb_v1.00.xsd",
+          "Length": 593,
+          "Sha256": "928f9c538bc72acee4b1b0716f34b2b3f790a029691a71ad47f9bcd1b174e40d"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 34892,
+          "Sha256": "306ec811ce3048be0e2e6c8bb188c6cb679f41240a655bdd9778338f2a4af735"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3749,
+          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=TM\u002BOHbWgTOI=",
+      "Text": "Esquemas XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9 (novo Leiaute da NF-e, NT 2020.006 v.1.20) V\u00E1lido a partir de 01/09/2021. Publicado em 17/03/2021. Substituido pelo PL_009f_V4_00_NT_2020_005_v100.zip",
+      "PublishedAt": "2021-09-01T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.312699+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009_V4_00_NT_2020_006_v1.20.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 70894
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20047,
+          "Sha256": "d064e277403a72eeb14062b08a1e2bf953dd6b886815292ea462270b246851e8"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 303264,
+          "Sha256": "bcc44954d05240f023c0a2f0bd6a50fad1db3e2dce3b32e30048fef964fa67eb"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "prod_leiauteNFe_v4.00.xsd",
+          "Length": 302206,
+          "Sha256": "7898341be437ac559a6a2d5f8b7ff513106d9d3358d37ebc0994ea15007f5caa"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21476,
+          "Sha256": "ea470ae432e6662c64477d1935e641cdb2279ab487f8bfda6c0eafce6c28d840"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mTqIpyaZCAU=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Distribui\u00E7\u00E3o de DF-e v.1.03. Publicado em 23/06/2022 (ZIP)",
+      "PublishedAt": "2022-06-23T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.3627896+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_NFeDistDFe_103.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 6231
+      },
+      "Files": [
+        {
+          "FileName": "distDFeInt_v1.01.xsd",
+          "Length": 2990,
+          "Sha256": "ea4da56b30dcc36fdecec1670a646f2fc5f0bbaf3f6597ba269064254f7333db"
+        },
+        {
+          "FileName": "resEvento_v1.01.xsd",
+          "Length": 3498,
+          "Sha256": "44359e6cc81f6e44471fb89c440c5655d49ac1ce5616e660beed7de8944300a2"
+        },
+        {
+          "FileName": "resNFe_v1.01.xsd",
+          "Length": 3773,
+          "Sha256": "9ac5ebb3967fc3e22958b298bcaef8d44f79ae26cb914c6aa56dc49b4234d0d2"
+        },
+        {
+          "FileName": "retDistDFeInt_v1.01.xsd",
+          "Length": 3349,
+          "Sha256": "f8faa44cc06ce1756a203a9e3693a8486ba87ca3799c5513e7b5b877812138dc"
+        },
+        {
+          "FileName": "tiposDistDFe_v1.01.xsd",
+          "Length": 6877,
+          "Sha256": "d8741cb99c9a73bc82ca1d2126dcf2782f63d472731d6ff6f090ee1f13077486"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yxUPAVPKsmA=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9o (Novo leiaute da NF-e, NT 2024.001 v.1.00) (ZIP). Publicado em 04/06/2024",
+      "PublishedAt": "2024-06-04T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.4747044+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009o_NT2024_001_v100.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 47865
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 334623,
+          "Sha256": "1664321df8c0fd4930affdb359adea4913ad870b2e884bb449e04236b59c2b8e"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21976,
+          "Sha256": "1ab4a4ebb9580a7efb45c9d545a9d3b7316cc965213345f667c86a5c7e56e33f"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=wE\u002BF/jg3BPI=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9p1 (Novo leiaute da NF-e, NT 2024.003 v.1.02) (ZIP). Publicado em 23/10/2024",
+      "PublishedAt": "2024-10-23T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.5711496+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009p1_NT2024_003_v1.02.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 46634
+      },
+      "Files": [
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 337999,
+          "Sha256": "3afe1420088ad7e28dec679f84249f6701e65d5fa5209c033eed76dbfeced125"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21976,
+          "Sha256": "1ab4a4ebb9580a7efb45c9d545a9d3b7316cc965213345f667c86a5c7e56e33f"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=sjdK/JDjQs8=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9p (Novo leiaute da NF-e, NT 2024.003 v.1.03) (ZIP). Publicado em 24/02/2025",
+      "PublishedAt": "2025-02-24T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.6462295+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009p_NT2024_003_v1.03.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 46645
+      },
+      "Files": [
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 602,
+          "Sha256": "b1f23b66a55356ecf1207a833ec4d57093a54d7a58f8d6d237db0694ccb4393d"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 628,
+          "Sha256": "90c5381a6468726cf63e3c8bf0593cbe8dcbf121d5c3a160dc987add3d88be47"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7801,
+          "Sha256": "0cbd4a8cf24c0a38a1d26d75cef499fd323273e8b914824c6c462e69be6c271c"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 617,
+          "Sha256": "c905bc7690f9171a9183e868b6906edf518a2142531b5977f05d38e7b6768299"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 568,
+          "Sha256": "ec103f360d2193f56a18630ec2b9676a1d09d1dbf2d98123f8c42ad0497e3db5"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 623,
+          "Sha256": "f088a06df63d8b4e24a726b73ec3328cdb54a575a75351fbf4a9476934c9dafd"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 595,
+          "Sha256": "1712598b391a46e24fb399b79c3e8049349bd00c892ec30249daf21aad0fc324"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 610,
+          "Sha256": "cff8456db0a6fe1195543d731ed9563b0664df2d6135ea77115dcd3069506b5a"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 606,
+          "Sha256": "bdb5b01bc77885756f4660bb14f120ae5f8853f962deb50fbf42c96df65b8f29"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "157eb4e4019f584a3473a52c1fb8ca9edcfef4b9767199bb9f169796a9934b33"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 3902,
+          "Sha256": "a02de771f9cd26b8440dc39f661d43aae8e71205052d0041510984b4143e4070"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20000,
+          "Sha256": "5d8826f29ff1b0f2fd3c1ccda808fdc2ebac73f6d4abf716cb9049eb5169c535"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 600,
+          "Sha256": "2abfc6198ece784e7a6a4bd1093002d1513d3dbecd4b51d9a207d4ae81ffc2ef"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 579,
+          "Sha256": "fe95c091dab0f35cc56734ffb870d753d35770501dc360956283cad52deb8239"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "d61d15303f8ccf77e6e5d77a8153255a6906e0d00385dc5000db19ed3bfa96e0"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 337998,
+          "Sha256": "c814a537f59059caa4124c954fe8cd98a0e4300d527d6b0b4cb77959a747766a"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21976,
+          "Sha256": "1ab4a4ebb9580a7efb45c9d545a9d3b7316cc965213345f667c86a5c7e56e33f"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 522,
+          "Sha256": "0ac9d4c146b6db779f4b6a531045899b919d42e1bb87eb96d6f692bb14b8b646"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WJZMmPlQAE4=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010a (Novo leiaute da NF-e, NT 2025.002 v.1.01) (ZIP). Publicado em 15/04/2025",
+      "PublishedAt": "2025-04-15T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.6935071+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010a_NT2025_002_v1.01.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 36850
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 35021,
+          "Sha256": "68d5d5be32db4b44d58aa5f51689887e0fe1a31be828d33cbb7dfbaf30a988e8"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 339794,
+          "Sha256": "6d47aa454b1b8e994fac63128adddb2e5e9597d8d7ebba1d22a86159ced17a3b"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21986,
+          "Sha256": "e3ad7be9fabad9f034a0f3054efd5bbd45b544591b9ddd48d049108adab287c7"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G3fIxJUvAD8=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Evento de Averba\u00E7\u00E3o v1.01 (atualizado em 30/04/2025) (ZIP)",
+      "PublishedAt": "2025-04-30T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.7633547+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "Evento_Averb_PL_v1.01.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 12149
+      },
+      "Files": [
+        {
+          "FileName": "Averb_v1.00.xsd",
+          "Length": 661,
+          "Sha256": "d8c07735204a581a504df512f88de2b0053d8f3febadc3cd7884062e19ea59fd"
+        },
+        {
+          "FileName": "e790700_v1.00.xsd",
+          "Length": 6775,
+          "Sha256": "defac96a3cbb4b2bbf042383281e40ee65151b14b858cb5cab2a8e7715378a4a"
+        },
+        {
+          "FileName": "envAverb_v1.00.xsd",
+          "Length": 589,
+          "Sha256": "1f47cbf61b12b51ffec4ce1d14a1c2205057d2244bd198d581930b6b4c665e24"
+        },
+        {
+          "FileName": "leiauteAverb_v1.00.xsd",
+          "Length": 21839,
+          "Sha256": "ad0046769de4dea04e761cfd6ab2b21bc57540f4fc3c2ddb908e1c0f2d2f47b3"
+        },
+        {
+          "FileName": "procAverbNFe_v1.00.xsd",
+          "Length": 627,
+          "Sha256": "f194b4edd46a9652f358549e440af8cbd6b4c4694341f7adc948ca2edaac44e5"
+        },
+        {
+          "FileName": "retEnvAverb_v1.00.xsd",
+          "Length": 593,
+          "Sha256": "928f9c538bc72acee4b1b0716f34b2b3f790a029691a71ad47f9bcd1b174e40d"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 34417,
+          "Sha256": "b51ee76afc757198662b7615f4af33bfd23df477eb42ee785fcffa32f56e8605"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3749,
+          "Sha256": "8ce2a385b593c85acf09cb03521f9e730dad2b2e6a5d02cc6f5b688ca94ce230"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=0qRvxtvKcj4=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 9q (Novo leiaute da NF-e, NT 2025.001 v.1.00) (ZIP). Publicado em 19/05/2025",
+      "PublishedAt": "2025-05-19T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.8895507+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_009q_NT2025_001_v1.00.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 45617
+      },
+      "Files": [
+        {
+          "FileName": "consReciNFe_v4.00.xsd",
+          "Length": 619,
+          "Sha256": "0520356a8ac619c8730f793ed2a955418ce5a138b6811f3a6f2c0e72017002c5"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 577,
+          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
+        },
+        {
+          "FileName": "consStatServ_v4.00.xsd",
+          "Length": 604,
+          "Sha256": "20c2cae522ac79ea52353ca66d7595c6616a46a491e561b076145fe8574b8773"
+        },
+        {
+          "FileName": "enviNFe_v4.00.xsd",
+          "Length": 609,
+          "Sha256": "9ba17a12e3fd6e153bd8676450526ba3bcfc15b75ecb372823826ee827b8c3ef"
+        },
+        {
+          "FileName": "inutNFe_v4.00.xsd",
+          "Length": 615,
+          "Sha256": "d50dd40f010634d8576ad880552a3d186bd4cfe0a4b554f3097dae2cc5c6a59e"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20502,
+          "Sha256": "e74e697bc033d8eec01ff75487eb649598250dd7715f6d120eec817fb2506e8e"
+        },
+        {
+          "FileName": "leiauteConsStatServ_v4.00.xsd",
+          "Length": 4000,
+          "Sha256": "cdc0813b5bf0087c7c8510f6ea0c2a367c829d9ea4b44c23533d18d3bcf23375"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 7994,
+          "Sha256": "fd501253ebc1400ef8a753f6ff8dffbf4f5bd07461f1d789c38839c26d26928c"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 335227,
+          "Sha256": "70499ad19d4c64282ec6a339692f5da84f2b7c57572b2b3b745525bfa1fa5e9a"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 531,
+          "Sha256": "3c79d7cdb26be1bc417fa5fc24da56e23de31e1b6003c0a56d26640b1164db3a"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 588,
+          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
+        },
+        {
+          "FileName": "procNFe_v4.00.xsd",
+          "Length": 531,
+          "Sha256": "b7af3072ff7398aa557c42bc6d8198dd3c006b1a6ecaad66bc839a5c34cbcb84"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 611,
+          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
+        },
+        {
+          "FileName": "retConsStatServ_v4.00.xsd",
+          "Length": 613,
+          "Sha256": "337ceed7f74c0764edbc8a18feacaf8c33f66aa951c46b4b29b561cda7c2f7fb"
+        },
+        {
+          "FileName": "retEnviNFe_v4.00.xsd",
+          "Length": 626,
+          "Sha256": "d58b700f849ea7df9f1d35580ae0de425dfa1e295408c02609b81905b04ce4ce"
+        },
+        {
+          "FileName": "retInutNFe_v4.00.xsd",
+          "Length": 632,
+          "Sha256": "8b5590f79c157510c5f65a43c7325008c01677ebf24e14eef26e4817ea2673a1"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 22574,
+          "Sha256": "ca9a0be58e15b3065a1645af21f60b2e18edd6b13b9f5747c5c85e4692ebd13b"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=T97MsW48FOM=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.10, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 09/06/2025",
+      "PublishedAt": "2025-06-09T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.9442427+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010b_NT2025_002_v1.00.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 38148
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 39764,
+          "Sha256": "8c60750fce08bf1a27b9dd2f22809882c4c5eb8d685ffb4bd0a95b80eb2d46b1"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 345162,
+          "Sha256": "66451d4cb50f38f50aeacd4ba4276a5f6930b04b0876c679bd72a155515c6ae0"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21988,
+          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=r\u002BTFT/MIJ0E=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.20, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 30/07/2025",
+      "PublishedAt": "2025-07-30T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:17.9933046+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010b_NT2025_002_v1.20.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 38314
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 41209,
+          "Sha256": "671f7111b1c4f974f645bf2e13956ee667c6e66a086f5085e5b997a0e9910502"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 345262,
+          "Sha256": "46371dd0d3dd52bb451625c191c51a939f90e78bd40bde22e9bbc056ee020690"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21988,
+          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=R3nupHT9LqA=",
+      "Text": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.20 - RTC (ZIP). Publicado em 18/08/2025",
+      "PublishedAt": "2025-08-18T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.1352943+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "Eventos_RTC.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 24545
+      },
+      "Files": [
+        {
+          "FileName": "e110001_v1.00.xsd",
+          "Length": 2924,
+          "Sha256": "8f4911c2e617bf81a473db690733abbec7f1513b76bc563341c01c44a1f8f200"
+        },
+        {
+          "FileName": "e112110_v1.00.xsd",
+          "Length": 2949,
+          "Sha256": "10bf7c0df0038155201ea37d9c12b68b4cbea02867370afa3c4863af729b6016"
+        },
+        {
+          "FileName": "e112120_v1.00 .xsd",
+          "Length": 4516,
+          "Sha256": "27e654b1c7eee2feb4fffa694f0b5ee16618f61f7f849517a714c60cfd1e450c"
+        },
+        {
+          "FileName": "e112130_v1.00.xsd",
+          "Length": 5366,
+          "Sha256": "1c1f5e024bc6fba5d5dc2ea01d49b20d089ec5870dc89bc7f17135610e7ca4e8"
+        },
+        {
+          "FileName": "e112140_v1.00.xsd",
+          "Length": 4534,
+          "Sha256": "ec52646b5d7931dc87a41d6f11c585534d49bdf3d63ded6acbb52dc1b6bb4090"
+        },
+        {
+          "FileName": "e211110_v1.00.xsd",
+          "Length": 5441,
+          "Sha256": "6a547790c59890981a15dfb78c0c50fbaf064aa7ebbd756f26b2238811b41892"
+        },
+        {
+          "FileName": "e211120_v1.00.xsd",
+          "Length": 5215,
+          "Sha256": "56ffbebe2e9c957117c67892c5e3cf8a22dc03c2e8264fde45cae453b3e2b4fd"
+        },
+        {
+          "FileName": "e211124_v1.00.xsd",
+          "Length": 4602,
+          "Sha256": "f3be0304553022bfb44852a023cc1853686f2ba5cb017dfc87dace87dfd85945"
+        },
+        {
+          "FileName": "e211128_v1.00.xsd",
+          "Length": 2944,
+          "Sha256": "57a4df9a386af8b575ea1d5499a9b0b2dcb781169b40c390dfeb239f14605385"
+        },
+        {
+          "FileName": "e211130_v1.00.xsd",
+          "Length": 4286,
+          "Sha256": "9c6086a885c8f32c920437151aa3e6fa14f6f6f56055416805f3392c646fc0dd"
+        },
+        {
+          "FileName": "e211140_v1.00.xsd",
+          "Length": 4429,
+          "Sha256": "1081fbfdc78dbca20be80d9ee8abae094211100e4b5eea12c1b8c861e737619c"
+        },
+        {
+          "FileName": "e211150_v1.00.xsd",
+          "Length": 3709,
+          "Sha256": "de2504594bc3c317adab421c52b8fad35ad6406519b7198bb0d90406a2c6d2b1"
+        },
+        {
+          "FileName": "e212110_v1.00.xsd",
+          "Length": 3038,
+          "Sha256": "e4f76579f2324dccf361bcdfcc551e9ff5f021eefbb5ac8662c28fc12dcfe04a"
+        },
+        {
+          "FileName": "e212120_v1.00.xsd",
+          "Length": 2901,
+          "Sha256": "bacfaf3ee4e5ecf5517e42892f172ebb016203c4198671129612d7f32e0a6ba5"
+        },
+        {
+          "FileName": "e412120_v1.00.xsd",
+          "Length": 3542,
+          "Sha256": "6396c50672e7e93032b82b31a3f8b79e9494faaa65f9a470deaff399d4a91a89"
+        },
+        {
+          "FileName": "e412130_v1.00.xsd",
+          "Length": 3541,
+          "Sha256": "226f883090516d776ce632cb72f7ce4d3e6aa2b47432b21bec05a4bb29f276c8"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 31233,
+          "Sha256": "f20b13ad50eac1235aac2114fd1a98d89527c4bf895cb4e7a73342eaf53780da"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lM8atKSxb90=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.20, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 20/08/2025",
+      "PublishedAt": "2025-08-20T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.1900058+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010b_NT2025_002_v1.21.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 38334
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 41585,
+          "Sha256": "4a63ec7dd4ebff2d8badc2a1fd1b6057a55eb15ae39d880064bccc610199a512"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 345306,
+          "Sha256": "8bfb3d0f3fb2d52d2af83e1e95c568d9f90a95834f4aed651b800d2a676451d5"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21988,
+          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zaSePUxCMcs=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010b (Novo leiaute da NF-e, NT 2025.002 v.1.30, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 07/10/2025",
+      "PublishedAt": "2025-10-07T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.244003+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010b_NT2025_002_v1.30.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 38921
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 49310,
+          "Sha256": "c1c1f700de03da50c82f3fbf23db7e98929b5d1ee1bdedb4d546e33efa498ee6"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 345934,
+          "Sha256": "160abaa6c7c18e37b8f77a8b4bc1b24ec7ec0654ad27267ad5856d14bc6fb135"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21988,
+          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HNw47nrc4Xk=",
+      "Text": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.30 - RTC (ZIP). Publicado em 07/10/2025 - Atualizado em 30/10/2025",
+      "PublishedAt": "2025-10-07T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.3315777+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "Eventos_RTC.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 25834
+      },
+      "Files": [
+        {
+          "FileName": "e110001_v1.00.xsd",
+          "Length": 3062,
+          "Sha256": "d2e14b5d7215b64d2a893703143e158bc282084c08a08a794aded9bc6e834fe9"
+        },
+        {
+          "FileName": "e112110_v1.00.xsd",
+          "Length": 2949,
+          "Sha256": "10bf7c0df0038155201ea37d9c12b68b4cbea02867370afa3c4863af729b6016"
+        },
+        {
+          "FileName": "e112120_v1.00 .xsd",
+          "Length": 4516,
+          "Sha256": "27e654b1c7eee2feb4fffa694f0b5ee16618f61f7f849517a714c60cfd1e450c"
+        },
+        {
+          "FileName": "e112130_v1.00.xsd",
+          "Length": 5366,
+          "Sha256": "1c1f5e024bc6fba5d5dc2ea01d49b20d089ec5870dc89bc7f17135610e7ca4e8"
+        },
+        {
+          "FileName": "e112140_v1.00.xsd",
+          "Length": 4534,
+          "Sha256": "ec52646b5d7931dc87a41d6f11c585534d49bdf3d63ded6acbb52dc1b6bb4090"
+        },
+        {
+          "FileName": "e112150_v1.00.xsd",
+          "Length": 2626,
+          "Sha256": "f67b2a2dd0f6edd195ef2bb352956c624144232d2c59338567495fc55638dc7f"
+        },
+        {
+          "FileName": "e211110_v1.00.xsd",
+          "Length": 5445,
+          "Sha256": "7dd43dc4fdfeff35f2da61e1ba683a93119b07481ada214caacf659a08069282"
+        },
+        {
+          "FileName": "e211120_v1.00.xsd",
+          "Length": 5208,
+          "Sha256": "ad4a4fee96a2922df0b554553cda5010633bd6e2040de51c71a54e9bf8d9c385"
+        },
+        {
+          "FileName": "e211124_v1.00.xsd",
+          "Length": 4602,
+          "Sha256": "f3be0304553022bfb44852a023cc1853686f2ba5cb017dfc87dace87dfd85945"
+        },
+        {
+          "FileName": "e211128_v1.00.xsd",
+          "Length": 2944,
+          "Sha256": "57a4df9a386af8b575ea1d5499a9b0b2dcb781169b40c390dfeb239f14605385"
+        },
+        {
+          "FileName": "e211130_v1.00.xsd",
+          "Length": 4286,
+          "Sha256": "9c6086a885c8f32c920437151aa3e6fa14f6f6f56055416805f3392c646fc0dd"
+        },
+        {
+          "FileName": "e211140_v1.00.xsd",
+          "Length": 4429,
+          "Sha256": "1081fbfdc78dbca20be80d9ee8abae094211100e4b5eea12c1b8c861e737619c"
+        },
+        {
+          "FileName": "e211150_v1.00.xsd",
+          "Length": 3709,
+          "Sha256": "de2504594bc3c317adab421c52b8fad35ad6406519b7198bb0d90406a2c6d2b1"
+        },
+        {
+          "FileName": "e212110_v1.00.xsd",
+          "Length": 3038,
+          "Sha256": "e4f76579f2324dccf361bcdfcc551e9ff5f021eefbb5ac8662c28fc12dcfe04a"
+        },
+        {
+          "FileName": "e212120_v1.00.xsd",
+          "Length": 2901,
+          "Sha256": "bacfaf3ee4e5ecf5517e42892f172ebb016203c4198671129612d7f32e0a6ba5"
+        },
+        {
+          "FileName": "e412120_v1.00.xsd",
+          "Length": 3542,
+          "Sha256": "6396c50672e7e93032b82b31a3f8b79e9494faaa65f9a470deaff399d4a91a89"
+        },
+        {
+          "FileName": "e412130_v1.00.xsd",
+          "Length": 3541,
+          "Sha256": "226f883090516d776ce632cb72f7ce4d3e6aa2b47432b21bec05a4bb29f276c8"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 34165,
+          "Sha256": "bce65c0c6100e33c8c3a33d59ca59cedec81903ab7e1cf8951234ff9fdcb9ca5"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8chO69DQYZ8=",
+      "Text": "Esquema XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o n\u00BA 010c (NT 2022.002 v.1.30) (ZIP) - (Publicado em 26/03/2026)",
+      "PublishedAt": "2026-03-26T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.3840998+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010c_NT2022_002v1.30.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 39988
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 49310,
+          "Sha256": "c1c1f700de03da50c82f3fbf23db7e98929b5d1ee1bdedb4d546e33efa498ee6"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 351128,
+          "Sha256": "7d8af488538fe78809088f9c494cb7521ae856982210fd13a25496ccf429c8c1"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "66a117aaa78687fdb1355fc32a380ec859f3a98e850d7c4de5a07935eb1a6030"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 21988,
+          "Sha256": "63d393d69fb63568e39277d9794348fbe107e1c15d2dbce32fb63b6e41472c6d"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=IzuP2y0G6hk=",
+      "Text": "Esquemas XML NF-e - Pacote de Libera\u00E7\u00E3o Distribui\u00E7\u00E3o de DF-e v.1.04. Publicado em 03/07/2026 (ZIP)",
+      "PublishedAt": "2026-07-03T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.4275741+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_NFeDistDFe_104.zip",
+        "ContentType": "application/pdf",
+        "ContentLength": 7199
+      },
+      "Files": [
+        {
+          "FileName": "distDFeInt_v1.01.xsd",
+          "Length": 4030,
+          "Sha256": "2d95df1430b0f0e2b04c6f29cf6bb69cdb5a392ac52102987653902b9a34ff7a"
+        },
+        {
+          "FileName": "resEvento_v1.01.xsd",
+          "Length": 4493,
+          "Sha256": "77bd5c05e336fa2854f8ab71316e07fe30759c5efedf493bb684a77c26af9d55"
+        },
+        {
+          "FileName": "resNFe_v1.01.xsd",
+          "Length": 4927,
+          "Sha256": "6ca072e27d72d3a74065d3414af669f7ad525f8883a22af89d22da96095856fa"
+        },
+        {
+          "FileName": "retDistDFeInt_v1.01.xsd",
+          "Length": 4399,
+          "Sha256": "059c4183e190282851337e80725c6ac4e996736a85077246d8711b3b31406236"
+        },
+        {
+          "FileName": "tiposDistDFe_v1.01.xsd",
+          "Length": 8257,
+          "Sha256": "0bc215b9bda6422e37c2c28b80590b4c5ba3041f0db85ca17ebba61edadd7547"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=\u002BpBOYTXBtbk=",
+      "Text": "Schemas XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o 010d_v.1.03(ZIP) CNPJ Alfanum\u00E9rico- NT 2026.004.v.1.01- (Publicado em 10/07/2026)",
+      "PublishedAt": "2026-07-10T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.5502499+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010d_v1.03.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 67813
+      },
+      "Files": [
+        {
+          "FileName": "consCad_v2.00.xsd",
+          "Length": 600,
+          "Sha256": "8e5cfa3386c1e61999fc290ad0c3cf166258125447c53a342bea5036524b0fc0"
+        },
+        {
+          "FileName": "leiauteConsultaCadastro_v2.00.xsd",
+          "Length": 15469,
+          "Sha256": "85e613e63109398d79561bd2d7c372c62fdd033bde537c2c74cd2abaed9b5d9d"
+        },
+        {
+          "FileName": "retConsCad_v2.00.xsd",
+          "Length": 606,
+          "Sha256": "2662459d90461de342e9aeee5b9b9505d25f698e773e1d5c3a0207d7eb2fc9e2"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 33686,
+          "Sha256": "d89d4fe1136f89abc7878b440d91ac0e770fbc128dd35b483284c961d6c3fd5d"
+        },
+        {
+          "FileName": "envEvento_v1.00.xsd",
+          "Length": 575,
+          "Sha256": "e4d61ba81582b5f1f9a2a4b135d33f4c1ec1c8f9138a2343a9abfffa02bb2777"
+        },
+        {
+          "FileName": "leiauteEvento_v1.00.xsd",
+          "Length": 14594,
+          "Sha256": "9a48df8603f685653dfde27dbda72e0f47b5d3c13be0090952f1e82f8d2bc476"
+        },
+        {
+          "FileName": "procEventoNFe_v1.00.xsd",
+          "Length": 572,
+          "Sha256": "4263ee5d12e7a731efab126310aba4edb25612e5986a1c5dde0c87e6c6173798"
+        },
+        {
+          "FileName": "retEnvEvento_v1.00.xsd",
+          "Length": 569,
+          "Sha256": "5eb93a244c5b26c983c08f725f8eafaa1923664a992181b9d78f60cc8523fa72"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 22532,
+          "Sha256": "772619c85723e598840667ca66e7298a250442df47eeb94b397d2a333ce62047"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        },
+        {
+          "FileName": "consSitNFe_v4.00.xsd",
+          "Length": 577,
+          "Sha256": "44d816a725553a0c53508be919629c9235b42c5d41c358a05be8fdf61945f5c1"
+        },
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 49310,
+          "Sha256": "c1c1f700de03da50c82f3fbf23db7e98929b5d1ee1bdedb4d546e33efa498ee6"
+        },
+        {
+          "FileName": "leiauteConsSitNFe_v4.00.xsd",
+          "Length": 20523,
+          "Sha256": "646e3a6bd26720b12a1322d5d25181504d82175c3650e14a1120dfb65895b618"
+        },
+        {
+          "FileName": "leiauteInutNFe_v4.00.xsd",
+          "Length": 8014,
+          "Sha256": "e6aa8f817d445cd7796f5bf448ee462598cc00393608ffa038f3a7539de4b184"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 351487,
+          "Sha256": "69df93e582507d50db581d871655f6fbdc8ae51957cce2292c8f672b13d336f1"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 716,
+          "Sha256": "adce3646c13ceb54922ec3142fc1dc45bd4fb839ac35ad583e86c733c07d27df"
+        },
+        {
+          "FileName": "procInutNFe_v4.00.xsd",
+          "Length": 588,
+          "Sha256": "c71ce9ed656e22161923d77af47839421fa41c63703a064655880fed76e20334"
+        },
+        {
+          "FileName": "retConsReciNFe_v4.00.xsd",
+          "Length": 637,
+          "Sha256": "5cc8219feac16f43a21e168ec4cbf8d0dcf8dade5dccf3f07a42f538519129e9"
+        },
+        {
+          "FileName": "retConsSitNFe_v4.00.xsd",
+          "Length": 611,
+          "Sha256": "8b7188d6fe9e879ca057bfb68600746c7491d2e092e3dc5121a6cd5aa79272d5"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=c14derMqb2Y=",
+      "Text": "Schemas XML NF-e/NFC-e - Pacote de Libera\u00E7\u00E3o 010e_v.1.02 (ZIP) - NT 2025.002 v.1.40 , NT 2026.002 v.1.0 e NT 2026.003 v.1.0 - (Publicado em 10/07/2026)",
+      "PublishedAt": "2026-07-10T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.6117073+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "PL_010e_v1.02.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 41335
+      },
+      "Files": [
+        {
+          "FileName": "DFeTiposBasicos_v1.00.xsd",
+          "Length": 61958,
+          "Sha256": "7fe1dbd89a1dd80826c5134c2406b7eb5df4fa7a9177c5aa6e72319caba7c6d2"
+        },
+        {
+          "FileName": "leiauteNFe_v4.00.xsd",
+          "Length": 352527,
+          "Sha256": "598c71780cbc6b54f170464bd6d5538c2d01a99d987a1666b662d4e166b84bf7"
+        },
+        {
+          "FileName": "nfe_v4.00.xsd",
+          "Length": 716,
+          "Sha256": "adce3646c13ceb54922ec3142fc1dc45bd4fb839ac35ad583e86c733c07d27df"
+        },
+        {
+          "FileName": "tiposBasico_v4.00.xsd",
+          "Length": 22532,
+          "Sha256": "772619c85723e598840667ca66e7298a250442df47eeb94b397d2a333ce62047"
+        },
+        {
+          "FileName": "xmldsig-core-schema_v1.01.xsd",
+          "Length": 3747,
+          "Sha256": "f56744a5f51c03f027de13f39f869307091781a9ef1d91b1ebe14719ce28e1ac"
+        }
+      ]
+    },
+    {
+      "Url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=kp0SXLu\u002BZdI=",
+      "Text": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.40 - RTC (ZIP). Publicado em 27/07/2026",
+      "PublishedAt": "2026-07-27T00:00:00",
+      "ProcessedAt": "2026-12-25T15:11:18.7400635+00:00",
+      "HttpMetadata": {
+        "RemoteFileName": "Eventos_RTC.zip",
+        "ContentType": "application/zip",
+        "ContentLength": 24056
+      },
+      "Files": [
+        {
+          "FileName": "e110001_v1.00.xsd",
+          "Length": 3062,
+          "Sha256": "d2e14b5d7215b64d2a893703143e158bc282084c08a08a794aded9bc6e834fe9"
+        },
+        {
+          "FileName": "e112110_v1.00.xsd",
+          "Length": 2949,
+          "Sha256": "10bf7c0df0038155201ea37d9c12b68b4cbea02867370afa3c4863af729b6016"
+        },
+        {
+          "FileName": "e112120_v1.00 .xsd",
+          "Length": 4516,
+          "Sha256": "27e654b1c7eee2feb4fffa694f0b5ee16618f61f7f849517a714c60cfd1e450c"
+        },
+        {
+          "FileName": "e112130_v1.00.xsd",
+          "Length": 5366,
+          "Sha256": "1c1f5e024bc6fba5d5dc2ea01d49b20d089ec5870dc89bc7f17135610e7ca4e8"
+        },
+        {
+          "FileName": "e112140_v1.00.xsd",
+          "Length": 4534,
+          "Sha256": "ec52646b5d7931dc87a41d6f11c585534d49bdf3d63ded6acbb52dc1b6bb4090"
+        },
+        {
+          "FileName": "e112150_v1.00.xsd",
+          "Length": 2626,
+          "Sha256": "f67b2a2dd0f6edd195ef2bb352956c624144232d2c59338567495fc55638dc7f"
+        },
+        {
+          "FileName": "e211110_v1.00.xsd",
+          "Length": 5056,
+          "Sha256": "610452ad57365ee84667ebf2a38940422213aedf8f1419374e51ce13cc784d16"
+        },
+        {
+          "FileName": "e211124_v1.00.xsd",
+          "Length": 4602,
+          "Sha256": "f3be0304553022bfb44852a023cc1853686f2ba5cb017dfc87dace87dfd85945"
+        },
+        {
+          "FileName": "e211128_v1.00.xsd",
+          "Length": 2944,
+          "Sha256": "57a4df9a386af8b575ea1d5499a9b0b2dcb781169b40c390dfeb239f14605385"
+        },
+        {
+          "FileName": "e211130_v1.00.xsd",
+          "Length": 4286,
+          "Sha256": "9c6086a885c8f32c920437151aa3e6fa14f6f6f56055416805f3392c646fc0dd"
+        },
+        {
+          "FileName": "e211140_v1.00.xsd",
+          "Length": 4429,
+          "Sha256": "1081fbfdc78dbca20be80d9ee8abae094211100e4b5eea12c1b8c861e737619c"
+        },
+        {
+          "FileName": "e211150_v1.00.xsd",
+          "Length": 3709,
+          "Sha256": "de2504594bc3c317adab421c52b8fad35ad6406519b7198bb0d90406a2c6d2b1"
+        },
+        {
+          "FileName": "e212110_v1.00.xsd",
+          "Length": 3038,
+          "Sha256": "e4f76579f2324dccf361bcdfcc551e9ff5f021eefbb5ac8662c28fc12dcfe04a"
+        },
+        {
+          "FileName": "e212120_v1.00.xsd",
+          "Length": 2901,
+          "Sha256": "bacfaf3ee4e5ecf5517e42892f172ebb016203c4198671129612d7f32e0a6ba5"
+        },
+        {
+          "FileName": "e412120_v1.00.xsd",
+          "Length": 3542,
+          "Sha256": "6396c50672e7e93032b82b31a3f8b79e9494faaa65f9a470deaff399d4a91a89"
+        },
+        {
+          "FileName": "e412130_v1.00.xsd",
+          "Length": 3541,
+          "Sha256": "226f883090516d776ce632cb72f7ce4d3e6aa2b47432b21bec05a4bb29f276c8"
+        },
+        {
+          "FileName": "tiposBasico_v1.03.xsd",
+          "Length": 31233,
+          "Sha256": "f20b13ad50eac1235aac2114fd1a98d89527c4bf895cb4e7a73342eaf53780da"
         }
       ]
     }
