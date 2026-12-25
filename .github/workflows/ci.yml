@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.60 não suporta o Ubuntu 26.04
     
     steps:
     - name: Checkout repository
